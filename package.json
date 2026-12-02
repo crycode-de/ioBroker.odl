@@ -31,7 +31,7 @@
     "@alcalzone/release-script-plugin-manual-review": "^4.0.0",
     "@crycode/eslint-config": "^2.2.1",
     "@iobroker/adapter-dev": "^1.5.0",
-    "@iobroker/testing": "^5.1.1",
+    "@iobroker/testing": "^6.3.4",
     "@sentry/integrations": "^7.114.0",
     "@types/node": "^24.9.2",
     "eslint": "^9.39.0",
