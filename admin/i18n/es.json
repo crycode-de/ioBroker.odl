@@ -6,7 +6,7 @@
     "If this is enabled and a history for a value state is configured, the adapter tries to load missing history values for the last 7 days to fill up the history.": "Si está habilitado y se configura un historial para un estado de valor, el adaptador intenta cargar los valores de historial que faltan durante los últimos 7 días para completar el historial.",
     "Measuring stations": "Puntos de medición",
     "See also detailed information from the BfS.": "Ver también información detallada de la BfS.",
-    "Settings": "Ajustes",
+    "Settings": "Configuración",
     "Timeout for each request to the server in seconds. Default is 30.": "Tiempo de espera para cada solicitud al servidor en segundos. ",
     "Timeout while loading data": "Tiempo de espera durante la carga de datos",
     "Update history": "Historial de actualizaciones",
